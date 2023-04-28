@@ -70,7 +70,6 @@ Some settings may require a public repository
 ## Repository Details
 Change the Repository Details/About
 * Add a description
-* Add a link (website) to the component on Vaadin Directory
 * Add some Topics/Labels, e.g. ``api-client``, ``<Productname>-client``, ...
 
 
