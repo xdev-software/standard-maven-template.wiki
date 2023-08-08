@@ -22,7 +22,7 @@ Some settings may require a public repository
 * Enable "Limit how many branches and tags can be updated in a single push" (Up to 5)
 
 ### Collaborators and teams
-* Add the corresponding Team with role ``Maintain``
+* Add the corresponding Team with role ``Admin``
 
 ### Branches
 * Default branch: ``develop``
