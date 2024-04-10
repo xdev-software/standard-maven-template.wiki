@@ -23,6 +23,7 @@ Some settings may require a public repository
 
 ### Collaborators and teams
 * Add the corresponding Team with role ``Admin``
+* Add the ``Dependency Updates``-Team with role ``Write`` (if you want dependency updates, which is highly recommended)
 
 ### Branches
 * Default branch: ``develop``
