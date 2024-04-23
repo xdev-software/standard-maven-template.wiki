@@ -8,7 +8,7 @@ If you want to use this template do the following:
 4. The newly created GitHub repo should now contain the contents of this template, you can remove the temporary fodler now
 
 ## Fill in the template
-* Replace ``standard-maven-template`` with the repository name
+* Replace ``template-placeholder`` with the repository name
 * Check the Readme
 
 ## Repository Settings
