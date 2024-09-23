@@ -9,6 +9,7 @@ If you want to use this template do the following:
 
 ## Fill in the template
 * Replace ``template-placeholder`` with the repository name
+  * Exception: Do not replace it inside ``update-from-template.yml``!
 * Check the Readme
 
 ## Repository Settings
