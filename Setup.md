@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> #### For company internal projects
+> If you are planning to create something that you want to release publicly:<br/>
+> 🛑 **STOP** - Talk to the corresponding people (e.g. [AB-xdev](https://github.com/AB-xdev)) **BEFORE** you start coding a single line!<br/>
+> Publicly available components need to full-fill some important criteria, e.g. modularity, extensability, code style, maintenance planning, etc.<br/>
+
 If you want to use this template do the following:
 
 ## Initialize Git
