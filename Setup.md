@@ -49,7 +49,6 @@ Some settings may require a public repository
 ### Code security and analysis
 * Enable "Private vulnerability reporting"
 * Enable "Dependabot alerts"
-* Enable "Dependabot security updates"
 * Enable "Secret scanning"
 
 ### Secrets and variables - Actions
