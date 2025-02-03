@@ -49,6 +49,7 @@ Some settings may require a public repository
 ### Code security and analysis
 * Enable "Private vulnerability reporting"
 * Enable "Dependabot alerts"
+* Disable "Copilot Autofix"
 * Enable "Secret scanning"
 
 ### Secrets and variables - Actions
