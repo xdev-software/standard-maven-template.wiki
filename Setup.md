@@ -47,10 +47,7 @@ Some settings may require a public repository
 * Branch: ``gh-pages`` Folder: ``/`` ``(root)``
 
 ### Code security and analysis
-* Enable "Private vulnerability reporting"
-* Enable "Dependabot alerts"
-* Disable "Copilot Autofix"
-* Enable "Secret scanning"
+_This is now managed organization wide and no longer has to be configured manually_
 
 ### Secrets and variables - Actions
 #### Organization Secrets
