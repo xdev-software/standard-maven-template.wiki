@@ -53,8 +53,8 @@ _This is now managed organization wide and no longer has to be configured manual
 #### Organization Secrets
 <i>These need to be added by an organization administrator</i>
 * Required for releasing to Maven Central
-  * ``S01_OSS_SONATYPE_MAVEN_USERNAME``
-  * ``S01_OSS_SONATYPE_MAVEN_TOKEN``
+  * ``SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME``
+  * ``SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN``
   * ``MAVEN_GPG_PASSPHRASE``
   * ``MAVEN_GPG_PRIVATE_KEY``
 * Required for SonarCloud integration
