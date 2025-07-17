@@ -52,9 +52,10 @@ _This is now managed organization wide and no longer has to be configured manual
 ### Secrets and variables - Actions
 #### Organization Secrets
 <i>These need to be added by an organization administrator</i>
-* Required for releasing to Maven Central
+* Required for releasing Maven
   * ``SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME``
   * ``SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN``
+  * ``PACKAGES_CENTRAL_TOKEN``
   * ``MAVEN_GPG_PASSPHRASE``
   * ``MAVEN_GPG_PRIVATE_KEY``
 * Required for SonarCloud integration
