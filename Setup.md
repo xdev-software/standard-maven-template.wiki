@@ -55,23 +55,11 @@ _This is now managed organization wide and no longer has to be configured manual
 * Required for releasing Maven
   * ``SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME``
   * ``SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN``
-  * ``PACKAGES_CENTRAL_TOKEN``
+  * ``PACKAGES_CENTRAL_TOKEN`` - The PAT belongs to https://github.com/xdev-gh-bot
   * ``MAVEN_GPG_PASSPHRASE``
   * ``MAVEN_GPG_PRIVATE_KEY``
-* Required for SonarCloud integration
-  * ``SONAR_TOKEN`` - The token belongs to https://github.com/xdev-gh-bot
 * Required for updates from the template
   * ``UPDATE_FROM_TEMPLATE_PAT`` - The PAT belongs to https://github.com/xdev-gh-bot
-
-### GitHub apps
-* Install SonarCloud (required for SonarCloud integration)
-
-## Integrate SonarCloud
-* Create a new project in [our SonarCloud organisation](https://sonarcloud.io/organizations/xdev-software) and name it exactly like the created repo name
-  * Setup "New code" by using "Number of days"=30
-* Disable "Automatic Analysis" in "Administration/Analysis method"
-* To check if SonarCloud is working go to the GitHub actions Tab and execute the ``Sonar`` workflow manually
-* Check the results and possibly fix them
 
 ## Repository Details
 Change the Repository Details/About
