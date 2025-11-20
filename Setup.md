@@ -10,7 +10,7 @@ If you want to use this template do the following:
 ⚠️ Do not use the "Create a new repository"-Button of the GitHub UI. It will create a new repo with a unrelated history which will cause merge problems when syncing/updating with upstream.
 1. Clone the addon-template repository locally into a new (temporary) folder
 2. Create a new (empty - with no content) GitHub repository
-3. Change the origin of the cloned repo so that it points to the newly created empty GitHub repo ([this](https://stackoverflow.com/a/2432799) might be helpful) and push it
+3. Change the origin of the cloned repo so that it points to the newly created empty GitHub repo ([this](https://stackoverflow.com/a/2432799) might be helpful - `git remote set-url origin ...`) and push it
 4. The newly created GitHub repo should now contain the contents of this template, you can remove the temporary folder now
 
 ## Fill in the template
