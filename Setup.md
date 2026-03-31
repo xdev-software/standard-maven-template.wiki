@@ -30,6 +30,7 @@ Some settings may require a public repository
 
 ### Collaborators and teams
 * Add the corresponding Team with role ``Admin``
+* Add the ``Template Updates``-Team with role ``Write``
 * Add the ``Dependency Updates``-Team with role ``Write`` (if you want dependency updates, which is highly recommended)
 
 ### Branches
