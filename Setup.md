@@ -59,8 +59,6 @@ _This is now managed organization wide and no longer has to be configured manual
   * ``PACKAGES_CENTRAL_TOKEN`` - The PAT belongs to https://github.com/xdev-gh-bot
   * ``MAVEN_GPG_PASSPHRASE``
   * ``MAVEN_GPG_PRIVATE_KEY``
-* Required for updates from the template
-  * ``UPDATE_FROM_TEMPLATE_PAT`` - The PAT belongs to https://github.com/xdev-gh-bot
 
 ## Repository Details
 Change the Repository Details/About
