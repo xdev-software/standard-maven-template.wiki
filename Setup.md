@@ -44,7 +44,7 @@ Some settings may require a public repository
 * Enable "Allow GitHub Actions to create and approve pull requests"
 
 ### Pages
-* Source:``Deploy from action`
+* Source: `Deploy from action`
 
 ### Environments
 * `github-pages`
