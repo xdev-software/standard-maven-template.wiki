@@ -14,8 +14,8 @@ If you want to use this template do the following:
 4. The newly created GitHub repo should now contain the contents of this template, you can remove the temporary folder now
 
 ## Fill in the template
-* Replace ``template-placeholder`` with the repository name
-  * Exception: Do not replace it inside ``update-from-template.yml``!
+* Replace `template-placeholder` with the repository name
+  * Exception: Do not replace it inside `update-from-template.yml`!
 * Check the Readme
 
 ## Repository Settings
@@ -29,23 +29,26 @@ Some settings may require a public repository
 * Enable "Limit how many branches and tags can be updated in a single push" (Up to 5)
 
 ### Collaborators and teams
-* Add the corresponding Team with role ``Admin``
-* Add the ``Template Updates``-Team with role ``Write``
-* Add the ``Dependency Updates``-Team with role ``Write``
+* Add the corresponding Team with role `Admin`
+* Add the `Template Updates`-Team with role `Write`
+* Add the `Dependency Updates`-Team with role `Write`
 
 ### Branches
-* Default branch: ``develop``
+* Default branch: `develop`
 * Create and enable branch protection for
-  * ``develop`` (Development-Branch)
-  * ``master`` ("Current Release"-Branch)
+  * `develop` (Development-Branch)
+  * `master` ("Current Release"-Branch)
 
 ### Actions - General
 * Workflow permissions: "Read repository contents permission"
 * Enable "Allow GitHub Actions to create and approve pull requests"
 
 ### Pages
-* Source: ``Deploy from a branch``
-* Branch: ``gh-pages`` Folder: ``/`` ``(root)``
+* Source:``Deploy from action`
+
+### Environments
+* `github-pages`
+  * Deployment branches and tags -> `Protected branches only`
 
 ### Code security and analysis
 _This is now managed organization wide and no longer has to be configured manually_
@@ -54,16 +57,16 @@ _This is now managed organization wide and no longer has to be configured manual
 #### Organization Secrets
 <i>These need to be added by an organization administrator</i>
 * Required for releasing Maven
-  * ``SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME``
-  * ``SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN``
-  * ``PACKAGES_CENTRAL_TOKEN`` - The PAT belongs to https://github.com/xdev-gh-bot
-  * ``MAVEN_GPG_PASSPHRASE``
-  * ``MAVEN_GPG_PRIVATE_KEY``
+  * `SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME`
+  * `SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN`
+  * `PACKAGES_CENTRAL_TOKEN` - The PAT belongs to https://github.com/xdev-gh-bot
+  * `MAVEN_GPG_PASSPHRASE`
+  * `MAVEN_GPG_PRIVATE_KEY`
 
 ## Repository Details
 Change the Repository Details/About
 * Add a description
-* Add some Topics/Labels, e.g. ``api-client``, ``<Productname>-client``, ...
+* Add some Topics/Labels, e.g. `api-client`, `<Productname>-client`, ...
 
 
 ## Keeping up to date with the template
